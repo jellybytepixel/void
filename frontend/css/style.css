@@ -1,0 +1,76 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow: hidden;
+    background: #02020a;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+#app {
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+}
+
+#universe {
+    width: 100%;
+    height: 100%;
+}
+
+header {
+    position: absolute;
+    top: 30px;
+    left: 40px;
+    z-index: 2;
+}
+
+header h1 {
+    font-size: 36px;
+    letter-spacing: 12px;
+}
+
+header p {
+    font-size: 10px;
+    letter-spacing: 4px;
+    margin-top: 8px;
+    color: #aaaac5;
+}
+
+.info-panel {
+    position: absolute;
+    bottom: 65px;
+    left: 40px;
+    z-index: 2;
+}
+
+.info-panel h2 {
+    font-size: 20px;
+    letter-spacing: 3px;
+}
+
+.info-panel p {
+    color: #aaaac5;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.controls {
+    position: absolute;
+    bottom: 30px;
+    right: 40px;
+    display: flex;
+    gap: 25px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #aaaac5;
+}
+
+.controls span:last-child {
+    color: #70e6b0;
+}
